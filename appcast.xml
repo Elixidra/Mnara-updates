@@ -8,6 +8,24 @@
     <description>Mnara releases</description>
     <language>en</language>
     <item>
+      <title>Mnara 2.1.15</title>
+      <sparkle:shortVersionString>2.1.15</sparkle:shortVersionString>
+      <sparkle:version>75</sparkle:version>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:minimumUpdateVersion>61</sparkle:minimumUpdateVersion>
+      <sparkle:informationalUpdate><sparkle:belowVersion>61</sparkle:belowVersion></sparkle:informationalUpdate>
+      <link>https://elixidra.com/mnara</link>
+      <pubDate>Wed, 02 Dec 2026 20:15:41 +0000</pubDate>
+      <description><![CDATA[• Fixed: the Light/Dark setting now applies to the
+  menu-bar window and every other window.
+• Mnara 2 is a paid upgrade: elixidra.com/mnara]]></description>
+      <enclosure
+        url="https://github.com/Elixidra/Mnara-updates/releases/download/v2.1.15/Mnara-2.1.15.dmg"
+        sparkle:edSignature="nRj0MxwNWhIwlqW+x8RSpX/k5cqmIS7RNZT7ggbOGGYmPOGHWbmsEGRTwe7L2gnGKBOBSAZwT+rzvHo2QKOqDw=="
+        length="6898836"
+        type="application/octet-stream" />
+    </item>
+<item>
       <title>Mnara 1.5.15</title>
       <sparkle:shortVersionString>1.5.15</sparkle:shortVersionString>
       <sparkle:version>60.7</sparkle:version>
@@ -21,23 +39,6 @@
         url="https://github.com/Elixidra/Mnara-updates/releases/download/v1.5.15/Mnara-1.5.15.dmg"
         sparkle:edSignature="02yjgpkMMrtK/OrSKrGwZJkAr+Bh0hjq0EilLJjcI5yDrvTnPKTcclEHOLu80AVn4NhzvqYvrTYvGQUljYVLCQ=="
         length="6541764"
-        type="application/octet-stream" />
-    </item>
-<item>
-      <title>Mnara 2.1.14</title>
-      <sparkle:shortVersionString>2.1.14</sparkle:shortVersionString>
-      <sparkle:version>74</sparkle:version>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:minimumUpdateVersion>61</sparkle:minimumUpdateVersion>
-      <sparkle:informationalUpdate><sparkle:belowVersion>61</sparkle:belowVersion></sparkle:informationalUpdate>
-      <link>https://elixidra.com/mnara</link>
-      <pubDate>Wed, 02 Dec 2026 18:46:06 +0000</pubDate>
-      <description><![CDATA[• Small fixes to the new light and dark appearance.
-• Mnara 2 is a paid upgrade: elixidra.com/mnara]]></description>
-      <enclosure
-        url="https://github.com/Elixidra/Mnara-updates/releases/download/v2.1.14/Mnara-2.1.14.dmg"
-        sparkle:edSignature="iEhHIXa75ZhsQhZZQor5ouOgrGt399SKlw1g9Di4RnfKH8cSa48PIwgjSiDs+Afw/7d/EBQlynUiWfDtZYwwDQ=="
-        length="6897174"
         type="application/octet-stream" />
     </item>
 <item>
