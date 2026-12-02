@@ -8,6 +8,24 @@
     <description>Mnara releases</description>
     <language>en</language>
     <item>
+      <title>Mnara 2.1.13</title>
+      <sparkle:shortVersionString>2.1.13</sparkle:shortVersionString>
+      <sparkle:version>73</sparkle:version>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:minimumUpdateVersion>61</sparkle:minimumUpdateVersion>
+      <sparkle:informationalUpdate><sparkle:belowVersion>61</sparkle:belowVersion></sparkle:informationalUpdate>
+      <link>https://elixidra.com/mnara</link>
+      <pubDate>Wed, 02 Dec 2026 13:56:25 +0000</pubDate>
+      <description><![CDATA[• New: Appearance setting — Auto (follow macOS),
+  Light or Dark, in Settings → General.
+• Mnara 2 is a paid upgrade: elixidra.com/mnara]]></description>
+      <enclosure
+        url="https://github.com/Elixidra/Mnara-updates/releases/download/v2.1.13/Mnara-2.1.13.dmg"
+        sparkle:edSignature="WzKSxiU5O8I1zemNidW54rVtzMuqNT8KSbKtEai9k6LChCV7rawZKZRrg9sW2l/lnPqch99BhqP+c7VpuGF3Dw=="
+        length="6897220"
+        type="application/octet-stream" />
+    </item>
+<item>
       <title>Mnara 1.5.14</title>
       <sparkle:shortVersionString>1.5.14</sparkle:shortVersionString>
       <sparkle:version>60.5</sparkle:version>
@@ -19,24 +37,6 @@
         url="https://github.com/Elixidra/Mnara-updates/releases/download/v1.5.14/Mnara-1.5.14.dmg"
         sparkle:edSignature="tLHZA3KfVOYuQjRLf2Noy2CI0OuHnimS5ddmPA2z//oukpq/8Cc11W7B9cHPL0+QSXEWa5hIFqU3btkR9kM/DA=="
         length="6514519"
-        type="application/octet-stream" />
-    </item>
-<item>
-      <title>Mnara 2.1.12</title>
-      <sparkle:shortVersionString>2.1.12</sparkle:shortVersionString>
-      <sparkle:version>72</sparkle:version>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:minimumUpdateVersion>61</sparkle:minimumUpdateVersion>
-      <sparkle:informationalUpdate><sparkle:belowVersion>61</sparkle:belowVersion></sparkle:informationalUpdate>
-      <link>https://elixidra.com/mnara</link>
-      <pubDate>Thu, 26 Nov 2026 13:26:15 +0000</pubDate>
-      <description><![CDATA[• Arabic now reads right to left in the whole app.
-• Translation fixes in all 8 languages.
-• Mnara 2 is a paid upgrade: elixidra.com/mnara]]></description>
-      <enclosure
-        url="https://github.com/Elixidra/Mnara-updates/releases/download/v2.1.12/Mnara-2.1.12.dmg"
-        sparkle:edSignature="MyG1O5JA77bajf0/NSaIz7qemjPqrsfSdlPwJqd1UFxpdeXp8MnG2So1dvN+f0J6Jd3LQ5jwu2Wlgfxh45CaAw=="
-        length="6868332"
         type="application/octet-stream" />
     </item>
 <item>

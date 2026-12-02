@@ -8,6 +8,22 @@
     <description>Mnara releases</description>
     <language>en</language>
     <item>
+      <title>Mnara 2.1.13</title>
+      <sparkle:shortVersionString>2.1.13</sparkle:shortVersionString>
+      <sparkle:version>73</sparkle:version>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <pubDate>Wed, 02 Dec 2026 13:56:25 +0000</pubDate>
+      <description><![CDATA[• New: Appearance setting — Auto (follow macOS),
+  Light or Dark, in Settings → General.
+• Every window now has a matching light and dark
+  design.]]></description>
+      <enclosure
+        url="https://github.com/Elixidra/Mnara-updates/releases/download/v2.1.13/Mnara-2.1.13.dmg"
+        sparkle:edSignature="WzKSxiU5O8I1zemNidW54rVtzMuqNT8KSbKtEai9k6LChCV7rawZKZRrg9sW2l/lnPqch99BhqP+c7VpuGF3Dw=="
+        length="6897220"
+        type="application/octet-stream" />
+    </item>
+<item>
       <title>Mnara 2.1.12</title>
       <sparkle:shortVersionString>2.1.12</sparkle:shortVersionString>
       <sparkle:version>72</sparkle:version>
