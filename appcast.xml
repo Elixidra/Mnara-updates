@@ -8,6 +8,20 @@
     <description>Mnara releases</description>
     <language>en</language>
     <item>
+      <title>Mnara 1.5.16</title>
+      <sparkle:shortVersionString>1.5.16</sparkle:shortVersionString>
+      <sparkle:version>60.8</sparkle:version>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <pubDate>Wed, 02 Dec 2026 20:38:48 +0000</pubDate>
+      <description><![CDATA[• Fixed: the Light/Dark setting now applies to the
+  menu-bar window and every other window.]]></description>
+      <enclosure
+        url="https://github.com/Elixidra/Mnara-updates/releases/download/v1.5.16/Mnara-1.5.16.dmg"
+        sparkle:edSignature="LHlt09j1GqJZ3B/cQoTXX9W023guazMez/ia/FOmrJzB6ijehdcTKfI9UVR55tKw972aswnz5EzLevsV7AVCAA=="
+        length="6545407"
+        type="application/octet-stream" />
+    </item>
+<item>
       <title>Mnara 2.1.15</title>
       <sparkle:shortVersionString>2.1.15</sparkle:shortVersionString>
       <sparkle:version>75</sparkle:version>
