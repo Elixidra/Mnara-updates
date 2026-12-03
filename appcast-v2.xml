@@ -8,6 +8,20 @@
     <description>Mnara releases</description>
     <language>en</language>
     <item>
+      <title>Mnara 2.1.16</title>
+      <sparkle:shortVersionString>2.1.16</sparkle:shortVersionString>
+      <sparkle:version>76</sparkle:version>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <pubDate>Thu, 03 Dec 2026 11:23:10 +0000</pubDate>
+      <description><![CDATA[• Try Mnara 2 free for 14 days offline.
+• Health check no longer needs admin rights.]]></description>
+      <enclosure
+        url="https://github.com/Elixidra/Mnara-updates/releases/download/v2.1.16/Mnara-2.1.16.dmg"
+        sparkle:edSignature="X+lMQTZaebCzfaEJsMW+wSS0YNDrwtw9V4B58hjrtA6fPdMCj6gUl8YI4rQgXPTvVbH0D7RzcWKSe7ucfToUBw=="
+        length="6958469"
+        type="application/octet-stream" />
+    </item>
+<item>
       <title>Mnara 2.1.15</title>
       <sparkle:shortVersionString>2.1.15</sparkle:shortVersionString>
       <sparkle:version>75</sparkle:version>
