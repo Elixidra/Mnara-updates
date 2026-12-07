@@ -8,6 +8,19 @@
     <description>Mnara releases</description>
     <language>en</language>
     <item>
+      <title>Mnara 1.5.19</title>
+      <sparkle:shortVersionString>1.5.19</sparkle:shortVersionString>
+      <sparkle:version>60.11</sparkle:version>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <pubDate>Mon, 07 Dec 2026 11:29:35 +0000</pubDate>
+      <description><![CDATA[• Update button now checks for updates.]]></description>
+      <enclosure
+        url="https://github.com/Elixidra/Mnara-updates/releases/download/v1.5.19/Mnara-1.5.19.dmg"
+        sparkle:edSignature="MfL5BAQDuA+zfthOPvdrN/VC/ELUmo+Q5XsuaDwEm017dB+xkKo/SJf4mP4tG8fAHIXV1SzmlfGW+mRJYw5bBg=="
+        length="6559575"
+        type="application/octet-stream" />
+    </item>
+<item>
       <title>Mnara 1.5.18</title>
       <sparkle:shortVersionString>1.5.18</sparkle:shortVersionString>
       <sparkle:version>60.10</sparkle:version>
