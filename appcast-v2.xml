@@ -8,6 +8,19 @@
     <description>Mnara releases</description>
     <language>en</language>
     <item>
+      <title>Mnara 3.0.0</title>
+      <sparkle:shortVersionString>3.0.0</sparkle:shortVersionString>
+      <sparkle:version>79</sparkle:version>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <pubDate>Mon, 21 Dec 2026 16:42:32 +0000</pubDate>
+      <description><![CDATA[Mnara 3: everything you have stays, including your Personal licence. New optional Mnara Developer subscription: one local workspace for containers, ports, dev servers, services, local AI, databases, builds, VMs and read-only Kubernetes, with alerts and history. Monitoring only, no admin rights, nothing sent to the cloud.]]></description>
+      <enclosure
+        url="https://github.com/Elixidra/Mnara-updates/releases/download/v3.0.0/Mnara-3.0.0.dmg"
+        sparkle:edSignature="wLFpmbbOsLVNmQF9xbq4DmbRY1tIxppdKM7NdDF9y1hA2g5UpIkQcVepMB5p1n6pRqCZboP845fgrPb5ZJnTDQ=="
+        length="10221865"
+        type="application/octet-stream" />
+    </item>
+<item>
       <title>Mnara 2.1.16</title>
       <sparkle:shortVersionString>2.1.16</sparkle:shortVersionString>
       <sparkle:version>76</sparkle:version>
