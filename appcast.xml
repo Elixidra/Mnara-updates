@@ -8,20 +8,20 @@
     <description>Mnara releases</description>
     <language>en</language>
     <item>
-      <title>Mnara 3.0.2</title>
-      <sparkle:shortVersionString>3.0.2</sparkle:shortVersionString>
-      <sparkle:version>84</sparkle:version>
+      <title>Mnara 3.0.3</title>
+      <sparkle:shortVersionString>3.0.3</sparkle:shortVersionString>
+      <sparkle:version>86</sparkle:version>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <sparkle:minimumUpdateVersion>61</sparkle:minimumUpdateVersion>
       <sparkle:informationalUpdate><sparkle:belowVersion>61</sparkle:belowVersion></sparkle:informationalUpdate>
       <link>https://elixidra.com/mnara</link>
-      <pubDate>Tue, 22 Dec 2026 19:06:02 +0000</pubDate>
-      <description><![CDATA[Mnara 3.0.2: a redesigned Developer workspace. A grouped sidebar and a live header; compact Overview cards with one Infrastructure card; Edit Layout with an Add Widget panel, remove and resize; click a container, model or dev server for read-only details; new Local AI and System pages with model sizes, CPU and memory breakdown, fan speed and top processes. Monitoring only, as always: Mnara never controls your tools.
+      <pubDate>Tue, 22 Dec 2026 20:41:29 +0000</pubDate>
+      <description><![CDATA[Mnara 3.0.3: Settings → General now has an Updates section: Check for Updates, check automatically once a day, and download and install automatically. Alert sound, cooldown and per-metric thresholds now stay visible and editable even while alerts are off.
 • Mnara 2 is a paid upgrade: elixidra.com/mnara]]></description>
       <enclosure
-        url="https://github.com/Elixidra/Mnara-updates/releases/download/v3.0.2/Mnara-3.0.2.dmg"
-        sparkle:edSignature="yjTPNA9OR7OFXqHM2DLX8bkoraoJsgqlvttXMbyjhGkRPvdnRji5QcYLyuXgZ+cC7Yjj6KIuzG9bchUaRL1IDg=="
-        length="10668849"
+        url="https://github.com/Elixidra/Mnara-updates/releases/download/v3.0.3/Mnara-3.0.3.dmg"
+        sparkle:edSignature="YfRvPWMUnJsJoTl/xoj8wG8hn5Jz/lD1PDB4JdAPx1hGIWyifdtE1gF8NufQNk5NYcacWFvIU5yqyC4UgZDOBA=="
+        length="10687697"
         type="application/octet-stream" />
     </item>
 <item>
