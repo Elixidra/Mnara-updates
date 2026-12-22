@@ -8,6 +8,19 @@
     <description>Mnara releases</description>
     <language>en</language>
     <item>
+      <title>Mnara 3.0.2</title>
+      <sparkle:shortVersionString>3.0.2</sparkle:shortVersionString>
+      <sparkle:version>84</sparkle:version>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <pubDate>Tue, 22 Dec 2026 19:06:02 +0000</pubDate>
+      <description><![CDATA[Mnara 3.0.2: a redesigned Developer workspace. A grouped sidebar and a live header; compact Overview cards with one Infrastructure card; Edit Layout with an Add Widget panel, remove and resize; click a container, model or dev server for read-only details; new Local AI and System pages with model sizes, CPU and memory breakdown, fan speed and top processes. Monitoring only, as always: Mnara never controls your tools.]]></description>
+      <enclosure
+        url="https://github.com/Elixidra/Mnara-updates/releases/download/v3.0.2/Mnara-3.0.2.dmg"
+        sparkle:edSignature="yjTPNA9OR7OFXqHM2DLX8bkoraoJsgqlvttXMbyjhGkRPvdnRji5QcYLyuXgZ+cC7Yjj6KIuzG9bchUaRL1IDg=="
+        length="10668849"
+        type="application/octet-stream" />
+    </item>
+<item>
       <title>Mnara 3.0.1</title>
       <sparkle:shortVersionString>3.0.1</sparkle:shortVersionString>
       <sparkle:version>82</sparkle:version>
