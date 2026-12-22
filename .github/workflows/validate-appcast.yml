@@ -66,12 +66,15 @@ jobs:
           tree = ET.parse('appcast.xml')
           root = tree.getroot()
           items = root.findall('.//item')
-          versions = [int(item.findtext('sparkle:version', namespaces=NS) or 0) for item in items]
+          # Sparkle build numbers may be dotted (e.g. 60.11); compare them
+          # component-wise like Sparkle does, so 60.10 > 60.9.
+          raw = [(item.findtext('sparkle:version', namespaces=NS) or '0').strip() for item in items]
+          versions = [tuple(int(p) for p in v.split('.')) for v in raw]
           for i in range(len(versions) - 1):
             if versions[i] <= versions[i+1]:
-              print(f'ERROR: Version order wrong at index {i}: {versions[i]} should be > {versions[i+1]}')
+              print(f'ERROR: Version order wrong at index {i}: {raw[i]} should be > {raw[i+1]}')
               exit(1)
-          print(f'✓ Version order is correct: {versions}')
+          print(f'✓ Version order is correct: {raw}')
           "
 
       - name: Check latest DMG URL is reachable
