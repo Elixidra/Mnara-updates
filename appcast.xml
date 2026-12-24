@@ -8,20 +8,20 @@
     <description>Mnara releases</description>
     <language>en</language>
     <item>
-      <title>Mnara 3.0.6</title>
-      <sparkle:shortVersionString>3.0.6</sparkle:shortVersionString>
-      <sparkle:version>93</sparkle:version>
+      <title>Mnara 3.0.7</title>
+      <sparkle:shortVersionString>3.0.7</sparkle:shortVersionString>
+      <sparkle:version>94</sparkle:version>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <sparkle:minimumUpdateVersion>61</sparkle:minimumUpdateVersion>
       <sparkle:informationalUpdate><sparkle:belowVersion>61</sparkle:belowVersion></sparkle:informationalUpdate>
       <link>https://elixidra.com/mnara</link>
-      <pubDate>Wed, 23 Dec 2026 21:04:23 +0000</pubDate>
-      <description><![CDATA[Mnara 3.0.6: Colima, Podman and Docker connect by themselves when they run, and a tool that is stopped is named instead of hiding the others. Ports counts only real conflicts: two different programs on one port, named in plain words. The Servers card lists every program that listens, grouped as dev servers, databases, web servers and other services, with the memory each really uses. The Developer cards are smaller, so the Mac cards below stay in view.
+      <pubDate>Thu, 24 Dec 2026 10:36:34 +0000</pubDate>
+      <description><![CDATA[Mnara 3.0.7: security update. A copy that was modified or re-signed by someone else no longer unlocks paid features and shows how to get the real app from elixidra.com. Personal licences are now confirmed by Elixidra's own server, so an edited date no longer gives endless offline use; if that server is briefly unreachable, paid licences keep working for 30 days. Nothing about you or your files is sent.
 • Mnara 2 is a paid upgrade: elixidra.com/mnara]]></description>
       <enclosure
-        url="https://github.com/Elixidra/Mnara-updates/releases/download/v3.0.6/Mnara-3.0.6.dmg"
-        sparkle:edSignature="t8KHNBVKfXqGqyul8L5ST+SC8E5CKCiKc35KAuM0nd2LIRslyezzZisV5+XHeikY4CJ9n3OQKSPQB+Fi8wRIAw=="
-        length="10986923"
+        url="https://github.com/Elixidra/Mnara-updates/releases/download/v3.0.7/Mnara-3.0.7.dmg"
+        sparkle:edSignature="33laGt/ZKFfqlZh4i+hEN/qfOXyWCzNlcJcgDiUbyLr4H3dlzgt3Cb8LHMWpyvAhu3VfpKIg1ymTVD07nnJAAg=="
+        length="10995005"
         type="application/octet-stream" />
     </item>
 <item>
