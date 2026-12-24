@@ -8,6 +8,19 @@
     <description>Mnara releases</description>
     <language>en</language>
     <item>
+      <title>Mnara 1.5.20</title>
+      <sparkle:shortVersionString>1.5.20</sparkle:shortVersionString>
+      <sparkle:version>60.12</sparkle:version>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <pubDate>Thu, 24 Dec 2026 19:17:31 +0000</pubDate>
+      <description><![CDATA[Security update: paid features are now protected against modified or re-signed copies of Mnara, and Personal licences are confirmed by Elixidra's own server (if it is briefly unreachable, paid licences keep working for 30 days). Nothing changes in how Mnara looks or works.]]></description>
+      <enclosure
+        url="https://github.com/Elixidra/Mnara-updates/releases/download/v1.5.20/Mnara-1.5.20.dmg"
+        sparkle:edSignature="ZAbIvk+/PV5yFCK/zGLo7wVkS27QaWXKdAD3Eiq4caOZhFCp03LMI4h7jMGNdv7wR6rwn1QhpfjHkBrdsKEsCw=="
+        length="6629104"
+        type="application/octet-stream" />
+    </item>
+<item>
       <title>Mnara 3.0.8</title>
       <sparkle:shortVersionString>3.0.8</sparkle:shortVersionString>
       <sparkle:version>96</sparkle:version>
