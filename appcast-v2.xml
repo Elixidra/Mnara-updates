@@ -8,6 +8,19 @@
     <description>Mnara releases</description>
     <language>en</language>
     <item>
+      <title>Mnara 3.0.9</title>
+      <sparkle:shortVersionString>3.0.9</sparkle:shortVersionString>
+      <sparkle:version>99</sparkle:version>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <pubDate>Fri, 25 Dec 2026 13:18:40 +0000</pubDate>
+      <description><![CDATA[Mnara 3.0.9 fixes: Ollama's own model runner is no longer shown as a separate tool; Ports and Servers no longer flash Unavailable while their first reading loads; a stopped Podman or local AI server says it isn't running instead of showing an error; names in the workspace are shown in full; Local AI no longer flashes Unavailable after launch.]]></description>
+      <enclosure
+        url="https://github.com/Elixidra/Mnara-updates/releases/download/v3.0.9/Mnara-3.0.9.dmg"
+        sparkle:edSignature="BaV7BW3bPCG7TXEVWD3xvbVr6CNfdLKOe1SDw5PoF84g+Ah1FaG9D48zIfSXsK890LtPTj+Y3G1B+aQ4LlwWCg=="
+        length="11169276"
+        type="application/octet-stream" />
+    </item>
+<item>
       <title>Mnara 3.0.8</title>
       <sparkle:shortVersionString>3.0.8</sparkle:shortVersionString>
       <sparkle:version>96</sparkle:version>
