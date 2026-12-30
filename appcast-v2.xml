@@ -8,6 +8,19 @@
     <description>Mnara releases</description>
     <language>en</language>
     <item>
+      <title>Mnara 3.1.0</title>
+      <sparkle:shortVersionString>3.1.0</sparkle:shortVersionString>
+      <sparkle:version>105</sparkle:version>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <pubDate>Wed, 30 Dec 2026 16:57:34 +0000</pubDate>
+      <description><![CDATA[Mnara 3.1.0: a Dev disk cleaner (Xcode, node_modules, Docker images, package caches and old simulators, always with a preview and your confirmation); stop the program behind a busy port; start, stop and restart Docker containers and read their logs; team licences for 5, 10 or 25 Macs. Turn off Settings → Developer → Allow actions to keep Mnara read-only.]]></description>
+      <enclosure
+        url="https://github.com/Elixidra/Mnara-updates/releases/download/v3.1.0/Mnara-3.1.0.dmg"
+        sparkle:edSignature="MJAMgI8eS3F3Na10mqhx4t1trPhJKFs9nFXrdMyO8WmYr6z6FO+y6i9NMKCD91bGhyicJ7126yH/j++kair6AA=="
+        length="11514762"
+        type="application/octet-stream" />
+    </item>
+<item>
       <title>Mnara 3.0.10</title>
       <sparkle:shortVersionString>3.0.10</sparkle:shortVersionString>
       <sparkle:version>102</sparkle:version>
