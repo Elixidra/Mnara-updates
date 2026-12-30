@@ -1,0 +1,51 @@
+--- a/release.sh
++++ b/release.sh
+@@ -449,4 +449,5 @@
+-  # Step B — Clone fresh, update appcast, push to main
++  # Step B — Clone fresh, update appcast, merge it through an auto-merged PR
++  # (main in Mnara-updates requires a pull request and the Validate Appcast check)
+   UPDATES_DIR="/tmp/Mnara-updates-$$"
+   rm -rf "$UPDATES_DIR"
+   gh repo clone "$UPDATES_REPO" "$UPDATES_DIR" -- --depth=1 \
+@@ -469,19 +470,31 @@
+   if git diff --staged --quiet; then
+     echo "⚠️ appcast.xml unchanged"
+   else
++    RELEASE_BRANCH="release/mnara-$VERSION-$$"
++    git switch -c "$RELEASE_BRANCH"
+     git commit -m "release: Mnara $VERSION"
+-    # Retry push up to 3 times
+-    for attempt in 1 2 3; do
+-      if git push origin main; then
+-        echo "✅ appcast committed to main branch (attempt $attempt)"
++    git push origin "$RELEASE_BRANCH" || die "Failed to push $RELEASE_BRANCH"
++    PR_URL="$(gh pr create --repo "$UPDATES_REPO" --base main --head "$RELEASE_BRANCH" \
++      --title "release: Mnara $VERSION" \
++      --body "Appcast update for Mnara $VERSION, opened by release.sh. Merges itself once Validate Appcast passes.")" \
++      || die "Failed to open the appcast pull request"
++    echo "Opened $PR_URL"
++    gh pr merge "$PR_URL" --auto --squash --subject "release: Mnara $VERSION" --body "" \
++      || die "Failed to turn on auto-merge for $PR_URL"
++    MERGE_DEADLINE=$((SECONDS + 600))
++    while :; do
++      PR_STATE="$(gh pr view "$PR_URL" --json state --jq .state 2>/dev/null || true)"
++      if [[ "$PR_STATE" == "MERGED" ]]; then
++        echo "✅ appcast merged to main through $PR_URL"
+         break
+-      else
+-        echo "⚠️ Push failed (attempt $attempt), retrying..."
+-        git pull --rebase origin main || echo "⚠️ Pull failed before retrying the push"
+-        sleep 2
+       fi
+-      if [[ $attempt -eq 3 ]]; then
+-        die "Failed to push appcast after 3 attempts"
++      if [[ "$PR_STATE" == "CLOSED" ]]; then
++        die "Appcast pull request was closed without merging: $PR_URL"
+       fi
++      if (( SECONDS >= MERGE_DEADLINE )); then
++        die "Appcast pull request not merged after 10 minutes (check Validate Appcast): $PR_URL"
++      fi
++      echo "  Waiting for auto-merge (PR is '${PR_STATE:-unknown}')..."
++      sleep 15
+     done
+   fi
