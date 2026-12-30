@@ -8,20 +8,20 @@
     <description>Mnara releases</description>
     <language>en</language>
     <item>
-      <title>Mnara 3.1.0</title>
-      <sparkle:shortVersionString>3.1.0</sparkle:shortVersionString>
-      <sparkle:version>105</sparkle:version>
+      <title>Mnara 3.2.0</title>
+      <sparkle:shortVersionString>3.2.0</sparkle:shortVersionString>
+      <sparkle:version>106</sparkle:version>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <sparkle:minimumUpdateVersion>61</sparkle:minimumUpdateVersion>
       <sparkle:informationalUpdate><sparkle:belowVersion>61</sparkle:belowVersion></sparkle:informationalUpdate>
       <link>https://elixidra.com/mnara</link>
-      <pubDate>Wed, 30 Dec 2026 16:57:34 +0000</pubDate>
-      <description><![CDATA[Mnara 3.1.0: a Dev disk cleaner (Xcode, node_modules, Docker images, package caches and old simulators, always with a preview and your confirmation); stop the program behind a busy port; start, stop and restart Docker containers and read their logs; team licences for 5, 10 or 25 Macs. Turn off Settings → Developer → Allow actions to keep Mnara read-only.
+      <pubDate>Wed, 30 Dec 2026 18:46:43 +0000</pubDate>
+      <description><![CDATA[Mnara 3.2.0: manage local AI models (load, unload, download and delete Ollama models, always with a confirmation before deleting); get a notification when a long Xcode, npm or cargo build finishes. Turn off Settings → Developer → Allow actions to keep Mnara read-only.
 • Mnara 2 is a paid upgrade: elixidra.com/mnara]]></description>
       <enclosure
-        url="https://github.com/Elixidra/Mnara-updates/releases/download/v3.1.0/Mnara-3.1.0.dmg"
-        sparkle:edSignature="MJAMgI8eS3F3Na10mqhx4t1trPhJKFs9nFXrdMyO8WmYr6z6FO+y6i9NMKCD91bGhyicJ7126yH/j++kair6AA=="
-        length="11514762"
+        url="https://github.com/Elixidra/Mnara-updates/releases/download/v3.2.0/Mnara-3.2.0.dmg"
+        sparkle:edSignature="QJr6hz1pBZr2y17SNZbfgDc9kcYRb7x+qgkG2L0UlglRpW3q6RJPfu7/zU85CzVOKhxY6A0OK4NYBVbMDPAFAA=="
+        length="11795196"
         type="application/octet-stream" />
     </item>
 <item>
