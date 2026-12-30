@@ -8,20 +8,20 @@
     <description>Mnara releases</description>
     <language>en</language>
     <item>
-      <title>Mnara 3.0.9</title>
-      <sparkle:shortVersionString>3.0.9</sparkle:shortVersionString>
-      <sparkle:version>99</sparkle:version>
+      <title>Mnara 3.0.10</title>
+      <sparkle:shortVersionString>3.0.10</sparkle:shortVersionString>
+      <sparkle:version>102</sparkle:version>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <sparkle:minimumUpdateVersion>61</sparkle:minimumUpdateVersion>
       <sparkle:informationalUpdate><sparkle:belowVersion>61</sparkle:belowVersion></sparkle:informationalUpdate>
       <link>https://elixidra.com/mnara</link>
-      <pubDate>Fri, 25 Dec 2026 13:18:40 +0000</pubDate>
-      <description><![CDATA[Mnara 3.0.9 fixes: Ollama's own model runner is no longer shown as a separate tool; Ports and Servers no longer flash Unavailable while their first reading loads; a stopped Podman or local AI server says it isn't running instead of showing an error; names in the workspace are shown in full; Local AI no longer flashes Unavailable after launch.
+      <pubDate>Wed, 30 Dec 2026 11:33:35 +0000</pubDate>
+      <description><![CDATA[Mnara 3.0.10 fixes: CPU use per app in the CPU inspector is now correct on Apple silicon Macs; Settings → License shows the cancel notice and its error messages in your language.
 • Mnara 2 is a paid upgrade: elixidra.com/mnara]]></description>
       <enclosure
-        url="https://github.com/Elixidra/Mnara-updates/releases/download/v3.0.9/Mnara-3.0.9.dmg"
-        sparkle:edSignature="BaV7BW3bPCG7TXEVWD3xvbVr6CNfdLKOe1SDw5PoF84g+Ah1FaG9D48zIfSXsK890LtPTj+Y3G1B+aQ4LlwWCg=="
-        length="11169276"
+        url="https://github.com/Elixidra/Mnara-updates/releases/download/v3.0.10/Mnara-3.0.10.dmg"
+        sparkle:edSignature="Yd7QN5dTYyDpitQn0ifIBGO501CXw2EMKWh9ooh+Q0QfxbKTfv3a089RkX3g+d+GpYSwiyPECi+PAF/4e+YbBQ=="
+        length="11167898"
         type="application/octet-stream" />
     </item>
 <item>

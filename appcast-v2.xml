@@ -7,6 +7,19 @@
     <link>https://raw.githubusercontent.com/Elixidra/Mnara-updates/main/appcast-v2.xml</link>
     <description>Mnara releases</description>
     <language>en</language>
+    <item>
+      <title>Mnara 3.0.10</title>
+      <sparkle:shortVersionString>3.0.10</sparkle:shortVersionString>
+      <sparkle:version>102</sparkle:version>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <pubDate>Wed, 30 Dec 2026 11:33:35 +0000</pubDate>
+      <description><![CDATA[Mnara 3.0.10 fixes: CPU use per app in the CPU inspector is now correct on Apple silicon Macs; Settings → License shows the cancel notice and its error messages in your language.]]></description>
+      <enclosure
+        url="https://github.com/Elixidra/Mnara-updates/releases/download/v3.0.10/Mnara-3.0.10.dmg"
+        sparkle:edSignature="Yd7QN5dTYyDpitQn0ifIBGO501CXw2EMKWh9ooh+Q0QfxbKTfv3a089RkX3g+d+GpYSwiyPECi+PAF/4e+YbBQ=="
+        length="11167898"
+        type="application/octet-stream" />
+    </item>
 <item>
       <title>Mnara 3.0.9</title>
       <sparkle:shortVersionString>3.0.9</sparkle:shortVersionString>
@@ -137,7 +150,7 @@
         length="10221865"
         type="application/octet-stream" />
     </item>
-    <item>
+<item>
       <title>Mnara 2.1.17</title>
       <sparkle:shortVersionString>2.1.17</sparkle:shortVersionString>
       <sparkle:version>77</sparkle:version>
