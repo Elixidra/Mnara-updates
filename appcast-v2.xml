@@ -8,6 +8,19 @@
     <description>Mnara releases</description>
     <language>en</language>
     <item>
+      <title>Mnara 3.3.1</title>
+      <sparkle:shortVersionString>3.3.1</sparkle:shortVersionString>
+      <sparkle:version>108</sparkle:version>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <pubDate>Thu, 31 Dec 2026 21:48:51 +0000</pubDate>
+      <description><![CDATA[Mnara 3.3.1: Energy. See how much power your Mac uses right now, its energy today, this week and this month, and an estimated cost once you enter your electricity price in Settings. History shows the last 30 days with CSV export, and an estimate of which apps add to the power use (by CPU time; GPU and Neural Engine not counted). Readings come from your Mac's own power sensor, so a plug-in meter may differ slightly. Also: the trial strip now says Personal trial, and Arabic shows Arabic size units everywhere.]]></description>
+      <enclosure
+        url="https://github.com/Elixidra/Mnara-updates/releases/download/v3.3.1/Mnara-3.3.1.dmg"
+        sparkle:edSignature="qjOb00jZpgw355/myITEhHzzIYCEFGnjtoSenlm7MNyU94KORZOlmlxUiks/oy0N3zrshtgoktTNt/Exu7PWCQ=="
+        length="12507167"
+        type="application/octet-stream" />
+    </item>
+<item>
       <title>Mnara 3.3.0</title>
       <sparkle:shortVersionString>3.3.0</sparkle:shortVersionString>
       <sparkle:version>107</sparkle:version>
