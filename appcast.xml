@@ -8,20 +8,20 @@
     <description>Mnara releases</description>
     <language>en</language>
     <item>
-      <title>Mnara 3.4.0</title>
-      <sparkle:shortVersionString>3.4.0</sparkle:shortVersionString>
-      <sparkle:version>109</sparkle:version>
+      <title>Mnara 3.5.0</title>
+      <sparkle:shortVersionString>3.5.0</sparkle:shortVersionString>
+      <sparkle:version>110</sparkle:version>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <sparkle:minimumUpdateVersion>61</sparkle:minimumUpdateVersion>
       <sparkle:informationalUpdate><sparkle:belowVersion>61</sparkle:belowVersion></sparkle:informationalUpdate>
       <link>https://elixidra.com/mnara</link>
-      <pubDate>Fri, 01 Jan 2027 12:25:21 +0000</pubDate>
-      <description><![CDATA[Mnara 3.4.0: a weekly Mac report and desktop widgets. The morning after each week ends, Mnara sums up your Mac's past week: average CPU use, the apps that used the most, disk space day by day, alerts and cleaning, and you can export it as a PDF. New small and medium desktop widgets show your Mac's status at a glance. Personal users also see a way to unlock Mnara 3 Developer in the menu, which they can hide.
+      <pubDate>Fri, 01 Jan 2027 12:28:42 +0000</pubDate>
+      <description><![CDATA[Mnara 3.5.0: Shortcuts actions. Use Mnara from the Shortcuts app, Spotlight and Siri: Get Mac status, Clean caches, Stop process on port, Start container and Stop container. Actions that change something ask you to confirm first and name exactly what they will do. Also: Settings → License has a link for buying one Mnara 3 Developer licence for a team of 5, 10 or 25 Macs.
 • Mnara 2 is a paid upgrade: elixidra.com/mnara]]></description>
       <enclosure
-        url="https://github.com/Elixidra/Mnara-updates/releases/download/v3.4.0/Mnara-3.4.0.dmg"
-        sparkle:edSignature="JWF6Vp2TLXgHTK+w2TJGuCyE66bkHQg5LiOl+J1JF46P3YPht9l5oGuRLopd0ZO+ofdivg8TPbhYuU6UABqCDA=="
-        length="13082457"
+        url="https://github.com/Elixidra/Mnara-updates/releases/download/v3.5.0/Mnara-3.5.0.dmg"
+        sparkle:edSignature="ilpls0ILTt8SWakROjBYrN4A34t7/myl/Mh/Q8ou5RnNDAkYSQGRZxJVx31qb386++Kne86xgYO7P7yRqZe1Ag=="
+        length="13224398"
         type="application/octet-stream" />
     </item>
 <item>

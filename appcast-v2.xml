@@ -8,6 +8,19 @@
     <description>Mnara releases</description>
     <language>en</language>
     <item>
+      <title>Mnara 3.5.0</title>
+      <sparkle:shortVersionString>3.5.0</sparkle:shortVersionString>
+      <sparkle:version>110</sparkle:version>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <pubDate>Fri, 01 Jan 2027 12:28:42 +0000</pubDate>
+      <description><![CDATA[Mnara 3.5.0: Shortcuts actions. Use Mnara from the Shortcuts app, Spotlight and Siri: Get Mac status, Clean caches, Stop process on port, Start container and Stop container. Actions that change something ask you to confirm first and name exactly what they will do. Also: Settings → License has a link for buying one Mnara 3 Developer licence for a team of 5, 10 or 25 Macs.]]></description>
+      <enclosure
+        url="https://github.com/Elixidra/Mnara-updates/releases/download/v3.5.0/Mnara-3.5.0.dmg"
+        sparkle:edSignature="ilpls0ILTt8SWakROjBYrN4A34t7/myl/Mh/Q8ou5RnNDAkYSQGRZxJVx31qb386++Kne86xgYO7P7yRqZe1Ag=="
+        length="13224398"
+        type="application/octet-stream" />
+    </item>
+<item>
       <title>Mnara 3.4.0</title>
       <sparkle:shortVersionString>3.4.0</sparkle:shortVersionString>
       <sparkle:version>109</sparkle:version>
